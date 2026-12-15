@@ -1,0 +1,171 @@
+{"epoch":{"n":1,"origin":"start","text":"codex","at":"2026-12-12T06:50:03.902158285Z","turn":false}}
+{"row":{"id":1,"e":1}}
+{"epoch":{"n":2,"origin":"gui","command_id":"codex-scripted-0-1797058204570","text":"Show me a markdown showcase [[bench:md]]","at":"2026-12-12T06:50:04.630561616Z","turn":false}}
+{"epoch":{"n":2,"origin":"gui","command_id":"codex-scripted-0-1797058204570","text":"Show me a markdown showcase [[bench:md]]","at":"2026-12-12T06:50:04.630561616Z","turn":true}}
+{"row":{"id":2,"e":1}}
+{"row":{"id":41,"e":1,"s":[{"t":"  "},{"t":"\u003e_ ","fg":"p75"},{"t":"OpenAI Codex","a":1},{"t":" (v0.175.0)","a":2}]}}
+{"row":{"id":42,"e":1,"s":[{"t":"     "},{"t":"/home/demo/projects/tuidoc-playground/scripted-sessions/work","a":2}]}}
+{"row":{"id":47,"e":1,"s":[{"t":"  permissions: ","a":2},{"t":"YOLO mode","fg":"p5","a":1}]}}
+{"row":{"id":3,"e":1}}
+{"row":{"id":50,"e":1,"s":[{"t":"  "},{"t":"Tip:","fg":"p211","a":1},{"t":" Maximize usage with GPT-6.1 Sol. Try it on complex work for near-Astra performance at a lower cost."}]}}
+{"row":{"id":4,"e":1}}
+{"row":{"id":51,"e":2,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"row":{"id":52,"e":2,"s":[{"t":"› ","fg":"p255","bg":"p238","a":3},{"t":"Show me a markdown showcase [[bench:md]]","fg":"p255","bg":"p238"},{"t":"                                                                              ","bg":"p238"}]}}
+{"row":{"id":53,"e":2,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"row":{"id":5,"e":1}}
+{"row":{"id":58,"e":2,"s":[{"t":"• ","a":2},{"t":"# Release checklist","fg":"p211","a":9}]}}
+{"row":{"id":6,"e":1}}
+{"row":{"id":70,"e":2,"s":[{"t":"  This answer exercises every Markdown form an agent writes. The paragraph you are reading is deliberately long, so that"}]}}
+{"row":{"id":71,"e":2,"s":[{"t":"  it wraps across several terminal rows at 120 columns and a parser has to join those rows back into one paragraph"}]}}
+{"row":{"id":72,"e":2,"s":[{"t":"  without losing or doubling a single word of it."}]}}
+{"row":{"id":7,"e":1}}
+{"row":{"id":74,"e":2,"s":[{"t":"  "},{"t":"## Inline styles","fg":"p216","a":1}]}}
+{"row":{"id":8,"e":1}}
+{"row":{"id":77,"e":2,"s":[{"t":"  Text can be "},{"t":"bold","fg":"p211","a":1},{"t":", "},{"t":"italic","fg":"p211","a":4},{"t":", "},{"t":"inline code","fg":"#a6e3a1"},{"t":", or a "},{"t":"link to the docs","fg":"p111","a":8},{"t":" ("},{"t":"https://example.com/docs","fg":"p111","a":8},{"t":"). Mixed "},{"t":"bold with ","fg":"p211","a":1},{"t":"code","fg":"#a6e3a1"},{"t":" inside","fg":"p211","a":1}]}}
+{"row":{"id":79,"e":2,"s":[{"t":"  also happens."}]}}
+{"row":{"id":9,"e":1}}
+{"row":{"id":80,"e":2,"s":[{"t":"  "},{"t":"## Lists","fg":"p216","a":1}]}}
+{"row":{"id":10,"e":1}}
+{"row":{"id":81,"e":2,"s":[{"t":"  "},{"t":"• ","fg":"p116"},{"t":"First item"}]}}
+{"row":{"id":85,"e":2,"s":[{"t":"  "},{"t":"• ","fg":"p116"},{"t":"Second item with a longer sentence that keeps going until it is long enough to wrap onto a second row of the"}]}}
+{"row":{"id":86,"e":2,"s":[{"t":"    terminal output"}]}}
+{"row":{"id":87,"e":2,"s":[{"t":"  "},{"t":"    • ","fg":"p116"},{"t":"Nested item one"}]}}
+{"row":{"id":89,"e":2,"s":[{"t":"  "},{"t":"    • ","fg":"p116"},{"t":"Nested item two"}]}}
+{"row":{"id":11,"e":1}}
+{"row":{"id":90,"e":2,"s":[{"t":"  "},{"t":"• ","fg":"p116"},{"t":"Third item"}]}}
+{"row":{"id":12,"e":1}}
+{"row":{"id":91,"e":2,"s":[{"t":"  "},{"t":"1. ","fg":"p12"},{"t":"Prepare the branch"}]}}
+{"row":{"id":93,"e":2,"s":[{"t":"  "},{"t":"2. ","fg":"p12"},{"t":"Run the tests"}]}}
+{"epoch":{"n":3,"origin":"gui","command_id":"codex-scripted-1-1797058209129","text":"Run the tool checks [[bench:tools]]","at":"2026-12-12T06:50:09.190944742Z","turn":false}}
+{"epoch":{"n":3,"origin":"gui","command_id":"codex-scripted-1-1797058209129","text":"Run the tool checks [[bench:tools]]","at":"2026-12-12T06:50:09.190944742Z","turn":true}}
+{"row":{"id":94,"e":2,"s":[{"t":"  "},{"t":"3. ","fg":"p12"},{"t":"Open the pull request"}]}}
+{"row":{"id":13,"e":1}}
+{"row":{"id":95,"e":2,"s":[{"t":"  \u003e A quoted note: release only from main.","fg":"p225"}]}}
+{"row":{"id":96,"e":2}}
+{"row":{"id":97,"e":2,"s":[{"t":"  "},{"t":"## Code","fg":"p216","a":1}]}}
+{"row":{"id":98,"e":2}}
+{"row":{"id":99,"e":2,"s":[{"t":"  "},{"t":"func","fg":"#cba6f7"},{"t":" ","fg":"#cdd6f4"},{"t":"add","fg":"#89b4fa"},{"t":"(","fg":"#9399b2"},{"t":"a","fg":"#eba0ac"},{"t":",","fg":"#9399b2"},{"t":" ","fg":"#cdd6f4"},{"t":"b","fg":"#eba0ac"},{"t":" ","fg":"#cdd6f4"},{"t":"int","fg":"#f9e2af"},{"t":")","fg":"#9399b2"},{"t":" ","fg":"#cdd6f4"},{"t":"int","fg":"#f9e2af"},{"t":" ","fg":"#cdd6f4"},{"t":"{","fg":"#9399b2"}]}}
+{"row":{"id":100,"e":2,"s":[{"t":"  "},{"t":"return","fg":"#cba6f7"},{"t":" a ","fg":"#cdd6f4"},{"t":"+","fg":"#94e2d5"},{"t":" b ","fg":"#cdd6f4"},{"t":"// the sum","fg":"#9399b2"}]}}
+{"row":{"id":102,"e":2,"s":[{"t":"  "},{"t":"}","fg":"#9399b2"}]}}
+{"row":{"id":101,"e":2}}
+{"row":{"id":103,"e":2,"s":[{"t":"  "},{"t":"git","fg":"#89b4fa"},{"t":" switch","fg":"#cdd6f4"},{"t":" -","fg":"#9399b2"},{"t":"c","fg":"#eba0ac"},{"t":" release/1.2","fg":"#cdd6f4"}]}}
+{"row":{"id":105,"e":2,"s":[{"t":"  "},{"t":"go","fg":"#89b4fa"},{"t":" test ./... ","fg":"#cdd6f4"},{"t":"\u0026\u0026","fg":"#94e2d5"},{"t":" ","fg":"#cdd6f4"},{"t":"echo","fg":"#89b4fa"},{"t":" ","fg":"#cdd6f4"},{"t":"\"ok\"","fg":"#a6e3a1"}]}}
+{"row":{"id":104,"e":2}}
+{"row":{"id":107,"e":2,"s":[{"t":"  "},{"t":"{\"","fg":"#9399b2"},{"t":"name","fg":"#89b4fa"},{"t":"\":","fg":"#9399b2"},{"t":" ","fg":"#cdd6f4"},{"t":"\"demo\"","fg":"#a6e3a1"},{"t":",","fg":"#9399b2"},{"t":" ","fg":"#cdd6f4"},{"t":"\"","fg":"#9399b2"},{"t":"version","fg":"#89b4fa"},{"t":"\":","fg":"#9399b2"},{"t":" ","fg":"#cdd6f4"},{"t":"\"1.2.0\"","fg":"#a6e3a1"},{"t":",","fg":"#9399b2"},{"t":" ","fg":"#cdd6f4"},{"t":"\"","fg":"#9399b2"},{"t":"private","fg":"#89b4fa"},{"t":"\":","fg":"#9399b2"},{"t":" ","fg":"#cdd6f4"},{"t":"true","fg":"#fab387"},{"t":"}","fg":"#9399b2"}]}}
+{"row":{"id":106,"e":2}}
+{"row":{"id":109,"e":2,"s":[{"t":"  "},{"t":"## Table","fg":"p216","a":1}]}}
+{"row":{"id":108,"e":2}}
+{"row":{"id":122,"e":2,"s":[{"t":"   Step       Owner     Status","fg":"#f9e2af","a":1}]}}
+{"row":{"id":123,"e":2,"s":[{"t":"  "},{"t":"━━━━━━━━━  ━━━━━━━  ━━━━━━━━━","a":2}]}}
+{"row":{"id":124,"e":2,"s":[{"t":"   Build       CI         done"}]}}
+{"row":{"id":125,"e":2,"s":[{"t":"  "},{"t":"─────────  ───────  ─────────","a":2}]}}
+{"row":{"id":126,"e":2,"s":[{"t":"   Review     Alice    pending"}]}}
+{"row":{"id":127,"e":2,"s":[{"t":"  "},{"t":"─────────  ───────  ─────────","a":2}]}}
+{"row":{"id":128,"e":2,"s":[{"t":"   Release     Bob     blocked"}]}}
+{"row":{"id":110,"e":2}}
+{"row":{"id":129,"e":2,"s":[{"t":"  ———"}]}}
+{"epoch":{"n":4,"origin":"gui","command_id":"codex-scripted-2-1797058213694","text":"Line one of a longer request\nLine two with more detail\nLine three closes it [[bench:short]]","at":"2026-12-12T06:50:13.755768422Z","turn":false}}
+{"epoch":{"n":4,"origin":"gui","command_id":"codex-scripted-2-1797058213694","text":"Line one of a longer request\nLine two with more detail\nLine three closes it [[bench:short]]","at":"2026-12-12T06:50:13.755768422Z","turn":true}}
+{"row":{"id":113,"e":2}}
+{"row":{"id":130,"e":2,"s":[{"t":"  "},{"t":"### 中文段落","fg":"p223","a":5}]}}
+{"row":{"id":131,"e":2}}
+{"row":{"id":137,"e":2,"s":[{"t":"  这是一段中文内容，用来检查宽字符的换行与拼接是否正确，以及 "},{"t":"加粗","fg":"p211","a":1},{"t":"、"},{"t":"代码","fg":"#a6e3a1"},{"t":" 在中文里的表现。"}]}}
+{"row":{"id":133,"e":2}}
+{"row":{"id":138,"e":2,"s":[{"t":"  That is all for the checklist."}]}}
+{"row":{"id":139,"e":2}}
+{"row":{"id":140,"e":2,"s":[{"t":"  Worked for 1s • 14:50","a":2}]}}
+{"row":{"id":141,"e":2}}
+{"row":{"id":143,"e":3,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"epoch":{"n":5,"origin":"gui","command_id":"codex-scripted-3-1797058218259","text":"请用中文总结一下这个仓库 [[bench:cjk]]","at":"2026-12-12T06:50:18.318910258Z","turn":false}}
+{"epoch":{"n":5,"origin":"gui","command_id":"codex-scripted-3-1797058218259","text":"请用中文总结一下这个仓库 [[bench:cjk]]","at":"2026-12-12T06:50:18.318910258Z","turn":true}}
+{"row":{"id":144,"e":3,"s":[{"t":"› ","fg":"p255","bg":"p238","a":3},{"t":"Run the tool checks [[bench:tools]]","fg":"p255","bg":"p238"},{"t":"                                                                                   ","bg":"p238"}]}}
+{"row":{"id":145,"e":3,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"row":{"id":146,"e":3}}
+{"row":{"id":151,"e":3,"s":[{"t":"• ","a":2},{"t":"Let me list the files first."}]}}
+{"row":{"id":148,"e":3}}
+{"row":{"id":155,"e":3,"s":[{"t":"•","a":2},{"t":" "},{"t":"Explored","a":1}]}}
+{"row":{"id":156,"e":3,"s":[{"t":"  └ ","a":2},{"t":"List","fg":"p75"},{"t":" ls -la"}]}}
+{"row":{"id":153,"e":3}}
+{"row":{"id":161,"e":3,"s":[{"t":"• ","a":2},{"t":"Now I will read a file that does not exist."}]}}
+{"row":{"id":157,"e":3}}
+{"row":{"id":162,"e":3,"s":[{"t":"•","a":2},{"t":" "},{"t":"Explored","a":1}]}}
+{"row":{"id":163,"e":3,"s":[{"t":"  └ ","a":2},{"t":"Read","fg":"p75"},{"t":" missing-file.txt"},{"t":" (exit 1)","fg":"p1"}]}}
+{"row":{"id":164,"e":3}}
+{"row":{"id":172,"e":3,"s":[{"t":"• ","a":2},{"t":"Next, a command with long output."}]}}
+{"row":{"id":166,"e":3}}
+{"row":{"id":176,"e":3,"s":[{"t":"•","fg":"p2","a":1},{"t":" "},{"t":"Ran","a":1},{"t":" "},{"t":"seq","fg":"#89b4fa"},{"t":" -","fg":"#9399b2"},{"t":"f","fg":"#eba0ac"},{"t":" ","fg":"#cdd6f4"},{"t":"'line %03g of the long output'","fg":"#a6e3a1"},{"t":" 1 120","fg":"#cdd6f4"}]}}
+{"epoch":{"n":6,"origin":"gui","command_id":"codex-scripted-4-1797058222820","text":"Pasted line 1: some context the person pasted into the prompt.\nPasted line 2: some context the person pasted into the prompt.\nPasted line 3: some context the person pasted into the prompt.\nPasted line 4: some context the person pasted into the prompt.\nPasted line 5: some context the person pasted into the prompt.\nPasted line 6: some context the person pasted into the prompt.\nPasted line 7: some context the person pasted into the prompt.\nPasted line 8: some context the person pasted into the prompt.\nPasted line 9: some context the person pasted into the prompt.\nPasted line 10: some context the person pasted into the prompt.\nPasted line 11: some context the person pasted into the prompt.\nPasted line 12: some context the person pasted into the prompt.\nPasted line 13: some context the person pasted into the prompt.\nPasted line 14: some context the person pasted into the prompt.\nPasted line 15: some context the person pasted into the prompt.\nPasted line 16: some context the person pasted into the prompt.\nPasted line 17: some context the person pasted into the prompt.\nPasted line 18: some context the person pasted into the prompt.\nPasted line 19: some context the person pasted into the prompt.\nPasted line 20: some context the person pasted into the prompt.\nPasted line 21: some context the person pasted into the prompt.\nPasted line 22: some context the person pasted into the prompt.\nPasted line 23: some context the person pasted into the prompt.\nPasted line 24: some context the person pasted into the prompt.\nPasted line 25: some context the person pasted into the prompt.\n[[bench:short]]","at":"2026-12-12T06:50:22.880458248Z","turn":false}}
+{"epoch":{"n":6,"origin":"gui","command_id":"codex-scripted-4-1797058222820","text":"Pasted line 1: some context the person pasted into the prompt.\nPasted line 2: some context the person pasted into the prompt.\nPasted line 3: some context the person pasted into the prompt.\nPasted line 4: some context the person pasted into the prompt.\nPasted line 5: some context the person pasted into the prompt.\nPasted line 6: some context the person pasted into the prompt.\nPasted line 7: some context the person pasted into the prompt.\nPasted line 8: some context the person pasted into the prompt.\nPasted line 9: some context the person pasted into the prompt.\nPasted line 10: some context the person pasted into the prompt.\nPasted line 11: some context the person pasted into the prompt.\nPasted line 12: some context the person pasted into the prompt.\nPasted line 13: some context the person pasted into the prompt.\nPasted line 14: some context the person pasted into the prompt.\nPasted line 15: some context the person pasted into the prompt.\nPasted line 16: some context the person pasted into the prompt.\nPasted line 17: some context the person pasted into the prompt.\nPasted line 18: some context the person pasted into the prompt.\nPasted line 19: some context the person pasted into the prompt.\nPasted line 20: some context the person pasted into the prompt.\nPasted line 21: some context the person pasted into the prompt.\nPasted line 22: some context the person pasted into the prompt.\nPasted line 23: some context the person pasted into the prompt.\nPasted line 24: some context the person pasted into the prompt.\nPasted line 25: some context the person pasted into the prompt.\n[[bench:short]]","at":"2026-12-12T06:50:22.880458248Z","turn":true}}
+{"row":{"id":177,"e":3,"s":[{"t":"  └ line 001 of the long output","a":2}]}}
+{"row":{"id":178,"e":3,"s":[{"t":"    "},{"t":"line 002 of the long output","a":2}]}}
+{"row":{"id":179,"e":3,"s":[{"t":"    "},{"t":"line 003 of the long output","a":2}]}}
+{"row":{"id":180,"e":3,"s":[{"t":"    "},{"t":"+117 lines (^t to view transcript)","a":2}]}}
+{"row":{"id":174,"e":3}}
+{"row":{"id":188,"e":3,"s":[{"t":"• ","a":2},{"t":"The listing worked, the missing file failed as expected, and the long command printed "},{"t":"120 lines","fg":"p211","a":1},{"t":"."}]}}
+{"row":{"id":181,"e":3}}
+{"row":{"id":189,"e":3,"s":[{"t":"  Worked for 1s • 14:50","a":2}]}}
+{"row":{"id":190,"e":3}}
+{"row":{"id":192,"e":4,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"row":{"id":193,"e":4,"s":[{"t":"› ","fg":"p255","bg":"p238","a":3},{"t":"Line one of a longer request","fg":"p255","bg":"p238"},{"t":"                                                                                          ","bg":"p238"}]}}
+{"row":{"id":194,"e":4,"s":[{"t":"  Line two with more detail","fg":"p255","bg":"p238"},{"t":"                                                                                             ","bg":"p238"}]}}
+{"row":{"id":195,"e":4,"s":[{"t":"  Line three closes it [[bench:short]]","fg":"p255","bg":"p238"},{"t":"                                                                                  ","bg":"p238"}]}}
+{"row":{"id":196,"e":4,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"row":{"id":197,"e":4}}
+{"row":{"id":203,"e":4,"s":[{"t":"• ","a":2},{"t":"Got it: I read all of your lines."}]}}
+{"row":{"id":199,"e":4}}
+{"row":{"id":207,"e":4,"s":[{"t":"  Worked for \u003c1s • 14:50","a":2}]}}
+{"row":{"id":205,"e":4}}
+{"row":{"id":208,"e":5,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"row":{"id":209,"e":5,"s":[{"t":"› ","fg":"p255","bg":"p238","a":3},{"t":"请用中文总结一下这个仓库 [[bench:cjk]]","fg":"p255","bg":"p238"},{"t":"                                                                                ","bg":"p238"}]}}
+{"row":{"id":210,"e":5,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"row":{"id":211,"e":5}}
+{"row":{"id":216,"e":5,"s":[{"t":"• ","a":2},{"t":"## 仓库概览","fg":"p216","a":1}]}}
+{"row":{"id":213,"e":5}}
+{"row":{"id":222,"e":5,"s":[{"t":"  这个仓库只有一个 "},{"t":"README.md","fg":"p211","a":1},{"t":" 文件和一次提交，工作区是干净的。"}]}}
+{"row":{"id":218,"e":5}}
+{"row":{"id":225,"e":5,"s":[{"t":"  "},{"t":"• ","fg":"p116"},{"t":"默认分支："},{"t":"main","fg":"#a6e3a1"}]}}
+{"row":{"id":226,"e":5,"s":[{"t":"  "},{"t":"• ","fg":"p116"},{"t":"提交数：1"}]}}
+{"row":{"id":228,"e":5,"s":[{"t":"  "},{"t":"• ","fg":"p116"},{"t":"未跟踪文件：无"}]}}
+{"row":{"id":221,"e":5}}
+{"row":{"id":230,"e":5,"s":[{"t":"  下一步建议先创建一个功能分支，再开始修改。"}]}}
+{"row":{"id":224,"e":5}}
+{"row":{"id":231,"e":5,"s":[{"t":"  Worked for \u003c1s • 14:50","a":2}]}}
+{"row":{"id":232,"e":5}}
+{"row":{"id":234,"e":6,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"row":{"id":235,"e":6,"s":[{"t":"› ","fg":"p255","bg":"p238","a":3},{"t":"Pasted line 1: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                        ","bg":"p238"}]}}
+{"row":{"id":236,"e":6,"s":[{"t":"  Pasted line 2: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                        ","bg":"p238"}]}}
+{"row":{"id":237,"e":6,"s":[{"t":"  Pasted line 3: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                        ","bg":"p238"}]}}
+{"row":{"id":238,"e":6,"s":[{"t":"  Pasted line 4: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                        ","bg":"p238"}]}}
+{"row":{"id":239,"e":6,"s":[{"t":"  Pasted line 5: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                        ","bg":"p238"}]}}
+{"row":{"id":240,"e":6,"s":[{"t":"  Pasted line 6: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                        ","bg":"p238"}]}}
+{"row":{"id":241,"e":6,"s":[{"t":"  Pasted line 7: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                        ","bg":"p238"}]}}
+{"row":{"id":242,"e":6,"s":[{"t":"  Pasted line 8: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                        ","bg":"p238"}]}}
+{"row":{"id":243,"e":6,"s":[{"t":"  Pasted line 9: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                        ","bg":"p238"}]}}
+{"row":{"id":244,"e":6,"s":[{"t":"  Pasted line 10: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":245,"e":6,"s":[{"t":"  Pasted line 11: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":246,"e":6,"s":[{"t":"  Pasted line 12: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":247,"e":6,"s":[{"t":"  Pasted line 13: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":248,"e":6,"s":[{"t":"  Pasted line 14: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":249,"e":6,"s":[{"t":"  Pasted line 15: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":250,"e":6,"s":[{"t":"  Pasted line 16: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":251,"e":6,"s":[{"t":"  Pasted line 17: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":252,"e":6,"s":[{"t":"  Pasted line 18: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":253,"e":6,"s":[{"t":"  Pasted line 19: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":254,"e":6,"s":[{"t":"  Pasted line 20: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":255,"e":6,"s":[{"t":"  Pasted line 21: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":256,"e":6,"s":[{"t":"  Pasted line 22: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":257,"e":6,"s":[{"t":"  Pasted line 23: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":258,"e":6,"s":[{"t":"  Pasted line 24: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":259,"e":6,"s":[{"t":"  Pasted line 25: some context the person pasted into the prompt.","fg":"p255","bg":"p238"},{"t":"                                                       ","bg":"p238"}]}}
+{"row":{"id":260,"e":6,"s":[{"t":"  [[bench:short]]","fg":"p255","bg":"p238"},{"t":"                                                                                                       ","bg":"p238"}]}}
+{"row":{"id":261,"e":6,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"row":{"id":262,"e":6}}
+{"row":{"id":263,"e":6,"s":[{"t":"• ","a":2},{"t":"done"}]}}
+{"row":{"id":264,"e":6}}
+{"row":{"id":266,"e":6,"s":[{"t":"  Worked for \u003c1s • 14:50","a":2}]}}
+{"row":{"id":267,"e":6}}
+{"row":{"id":45,"e":1,"s":[{"t":"────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────","fg":"p244"}]}}
+{"row":{"id":44,"e":1,"s":[{"t":"›","a":1},{"t":" "},{"t":"Ask Codex to do anything","a":2}]}}
+{"row":{"id":43,"e":1,"s":[{"t":"────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────","fg":"p244"}]}}
+{"row":{"id":55,"e":2,"s":[{"t":"  "},{"t":"GPT-6.2-Sol default","fg":"p223"},{"t":" · "},{"t":"/home/demo/projects/tuidoc-playground/scripted-sessions/work","fg":"p151"},{"t":" · "},{"t":"Show me a markdown showcase [[be…","fg":"p217"}]}}
+{"row":{"id":268,"e":6,"s":[{"t":"  "},{"t":"←","a":1},{"t":" for agents · "},{"t":"?","a":1},{"t":" for shortcuts                                                               ⚠ "},{"t":"1 warning","fg":"p179"},{"t":" · "},{"t":"f2","a":1},{"t":" to view"}]}}

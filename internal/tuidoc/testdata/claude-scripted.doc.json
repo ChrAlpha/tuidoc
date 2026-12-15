@@ -1,0 +1,841 @@
+{
+ "agent": "claude-code",
+ "header": {
+  "product": "Claude Code",
+  "version": "2.1.340",
+  "model": "Opus 5.5",
+  "cwd": "/home/demo/projects/tuidoc-playground/scripted-sessions/work",
+  "notes": [
+   "API Usage Billing"
+  ]
+ },
+ "turns": [
+  {
+   "id": "t51",
+   "user": {
+    "text": "Show me a markdown showcase [[bench:md]]"
+   },
+   "items": [
+    {
+     "kind": "text",
+     "id": "i59",
+     "blocks": [
+      {
+       "t": "h",
+       "level": 1,
+       "c": [
+        {
+         "t": "text",
+         "v": "Release checklist"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "This answer exercises every Markdown form an agent writes. The paragraph you are reading is deliberately long, so that it wraps across several terminal rows at 120 columns and a parser has to join those rows back into one paragraph without losing or doubling a single word of it."
+        }
+       ]
+      },
+      {
+       "t": "h",
+       "level": 2,
+       "c": [
+        {
+         "t": "text",
+         "v": "Inline styles"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "Text can be "
+        },
+        {
+         "t": "strong",
+         "v": "bold"
+        },
+        {
+         "t": "text",
+         "v": ", "
+        },
+        {
+         "t": "em",
+         "v": "italic"
+        },
+        {
+         "t": "text",
+         "v": ", "
+        },
+        {
+         "t": "code",
+         "v": "inline code"
+        },
+        {
+         "t": "text",
+         "v": ", or a link to the docs ("
+        },
+        {
+         "t": "link",
+         "v": "https://example.com/docs",
+         "href": "https://example.com/docs"
+        },
+        {
+         "t": "text",
+         "v": "). Mixed "
+        },
+        {
+         "t": "strong",
+         "v": "bold with"
+        },
+        {
+         "t": "text",
+         "v": " "
+        },
+        {
+         "t": "code",
+         "v": "code"
+        },
+        {
+         "t": "text",
+         "v": " "
+        },
+        {
+         "t": "strong",
+         "v": "inside"
+        },
+        {
+         "t": "text",
+         "v": " also happens."
+        }
+       ]
+      },
+      {
+       "t": "h",
+       "level": 2,
+       "c": [
+        {
+         "t": "text",
+         "v": "Lists"
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        [
+         {
+          "t": "p",
+          "c": [
+           {
+            "t": "text",
+            "v": "First item"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "t": "p",
+          "c": [
+           {
+            "t": "text",
+            "v": "Second item with a longer sentence that keeps going until it is long enough to wrap onto a second row of the terminal output"
+           }
+          ]
+         },
+         {
+          "t": "ul",
+          "items": [
+           [
+            {
+             "t": "p",
+             "c": [
+              {
+               "t": "text",
+               "v": "Nested item one"
+              }
+             ]
+            }
+           ],
+           [
+            {
+             "t": "p",
+             "c": [
+              {
+               "t": "text",
+               "v": "Nested item two"
+              }
+             ]
+            }
+           ]
+          ]
+         }
+        ],
+        [
+         {
+          "t": "p",
+          "c": [
+           {
+            "t": "text",
+            "v": "Third item"
+           }
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "t": "ol",
+       "start": 1,
+       "items": [
+        [
+         {
+          "t": "p",
+          "c": [
+           {
+            "t": "text",
+            "v": "Prepare the branch"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "t": "p",
+          "c": [
+           {
+            "t": "text",
+            "v": "Run the tests"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "t": "p",
+          "c": [
+           {
+            "t": "text",
+            "v": "Open the pull request"
+           }
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "t": "quote",
+       "blocks": [
+        {
+         "t": "p",
+         "c": [
+          {
+           "t": "text",
+           "v": "A quoted note: release only from main."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "h",
+       "level": 2,
+       "c": [
+        {
+         "t": "text",
+         "v": "Code"
+        }
+       ]
+      },
+      {
+       "t": "code",
+       "lines": [
+        [
+         {
+          "t": "func",
+          "fg": "p12"
+         },
+         {
+          "t": " ",
+          "fg": "p3"
+         },
+         {
+          "t": "add(a, b "
+         },
+         {
+          "t": "int",
+          "fg": "p6",
+          "a": 2
+         },
+         {
+          "t": ")",
+          "fg": "p3"
+         },
+         {
+          "t": " "
+         },
+         {
+          "t": "int",
+          "fg": "p6",
+          "a": 2
+         },
+         {
+          "t": " {"
+         }
+        ],
+        [
+         {
+          "t": "        "
+         },
+         {
+          "t": "return",
+          "fg": "p12"
+         },
+         {
+          "t": " a + b "
+         },
+         {
+          "t": "// the sum",
+          "fg": "p2"
+         }
+        ],
+        [
+         {
+          "t": "}"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "code",
+       "lines": [
+        [
+         {
+          "t": "git switch -c release/1.2"
+         }
+        ],
+        [
+         {
+          "t": "go "
+         },
+         {
+          "t": "test",
+          "fg": "p6"
+         },
+         {
+          "t": " ./... \u0026\u0026 "
+         },
+         {
+          "t": "echo",
+          "fg": "p6"
+         },
+         {
+          "t": " "
+         },
+         {
+          "t": "\"ok\"",
+          "fg": "p1"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "code",
+       "lines": [
+        [
+         {
+          "t": "{"
+         },
+         {
+          "t": "\"name\"",
+          "fg": "p6"
+         },
+         {
+          "t": ": "
+         },
+         {
+          "t": "\"demo\"",
+          "fg": "p1"
+         },
+         {
+          "t": ", "
+         },
+         {
+          "t": "\"version\"",
+          "fg": "p6"
+         },
+         {
+          "t": ": "
+         },
+         {
+          "t": "\"1.2.0\"",
+          "fg": "p1"
+         },
+         {
+          "t": ", "
+         },
+         {
+          "t": "\"private\"",
+          "fg": "p6"
+         },
+         {
+          "t": ": "
+         },
+         {
+          "t": "true",
+          "fg": "p12"
+         },
+         {
+          "t": "}"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "h",
+       "level": 2,
+       "c": [
+        {
+         "t": "text",
+         "v": "Table"
+        }
+       ]
+      },
+      {
+       "t": "table",
+       "head": [
+        [
+         {
+          "t": "text",
+          "v": "Step"
+         }
+        ],
+        [
+         {
+          "t": "text",
+          "v": "Owner"
+         }
+        ],
+        [
+         {
+          "t": "text",
+          "v": "Status"
+         }
+        ]
+       ],
+       "rows": [
+        [
+         [
+          {
+           "t": "text",
+           "v": "Build"
+          }
+         ],
+         [
+          {
+           "t": "text",
+           "v": "CI"
+          }
+         ],
+         [
+          {
+           "t": "text",
+           "v": "done"
+          }
+         ]
+        ],
+        [
+         [
+          {
+           "t": "text",
+           "v": "Review"
+          }
+         ],
+         [
+          {
+           "t": "text",
+           "v": "Alice"
+          }
+         ],
+         [
+          {
+           "t": "text",
+           "v": "pending"
+          }
+         ]
+        ],
+        [
+         [
+          {
+           "t": "text",
+           "v": "Release"
+          }
+         ],
+         [
+          {
+           "t": "text",
+           "v": "Bob"
+          }
+         ],
+         [
+          {
+           "t": "text",
+           "v": "blocked"
+          }
+         ]
+        ]
+       ],
+       "align": [
+        "l",
+        "c",
+        "r"
+       ]
+      },
+      {
+       "t": "hr"
+      },
+      {
+       "t": "h",
+       "level": 2,
+       "c": [
+        {
+         "t": "text",
+         "v": "中文段落"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "这是一段中文内容，用来检查宽字符的换行与拼接是否正确，以及 "
+        },
+        {
+         "t": "strong",
+         "v": "加粗"
+        },
+        {
+         "t": "text",
+         "v": "、"
+        },
+        {
+         "t": "code",
+         "v": "代码"
+        },
+        {
+         "t": "text",
+         "v": " 在中文里的表现。"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "That is all for the checklist."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "footer": {
+    "text": "Brewed for 1s · done 2:47 PM",
+    "duration": "1s"
+   },
+   "live": false
+  },
+  {
+   "id": "t118",
+   "user": {
+    "text": "Run the tool checks [[bench:tools]]"
+   },
+   "items": [
+    {
+     "kind": "text",
+     "id": "i127",
+     "blocks": [
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "Let me list the files first."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "tool",
+     "id": "i136",
+     "tool": "List",
+     "verb": "Listed 1 directory",
+     "status": "ok",
+     "more": {
+      "hint": "ctrl+o to expand"
+     }
+    },
+    {
+     "kind": "text",
+     "id": "i137",
+     "blocks": [
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "Now I will read a file that does not exist."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "tool",
+     "id": "i150",
+     "tool": "Read",
+     "verb": "Read 1 file · 1 failed",
+     "status": "error",
+     "more": {
+      "hint": "ctrl+o to expand"
+     }
+    },
+    {
+     "kind": "text",
+     "id": "i151",
+     "blocks": [
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "Next, a command with long output."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "tool",
+     "id": "i157",
+     "tool": "Bash",
+     "verb": "Ran",
+     "target": "seq -f 'line %03g of the long output' 1 120",
+     "status": "ok",
+     "output": [
+      [
+       {
+        "t": "line 001 of the long output"
+       }
+      ],
+      [
+       {
+        "t": "line 002 of the long output"
+       }
+      ],
+      [
+       {
+        "t": "line 003 of the long output"
+       }
+      ]
+     ],
+     "more": {
+      "lines": 117,
+      "hint": "ctrl+o to expand"
+     }
+    },
+    {
+     "kind": "text",
+     "id": "i167",
+     "blocks": [
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "The listing worked, the missing file failed as expected, and the long command printed "
+        },
+        {
+         "t": "strong",
+         "v": "120 lines"
+        },
+        {
+         "t": "text",
+         "v": "."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "footer": {
+    "text": "Cogitated for 1s · done 2:47 PM",
+    "duration": "1s"
+   },
+   "live": false
+  },
+  {
+   "id": "t177",
+   "user": {
+    "text": "Line one of a longer request\nLine two with more detail\nLine three closes it [[bench:short]]"
+   },
+   "items": [
+    {
+     "kind": "text",
+     "id": "i189",
+     "blocks": [
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "Got it: I read all of your lines."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "footer": {
+    "text": "Sautéed for 0s · done 2:47 PM",
+    "duration": "0s"
+   },
+   "live": false
+  },
+  {
+   "id": "t195",
+   "user": {
+    "text": "请用中文总结一下这个仓库 [[bench:cjk]]"
+   },
+   "items": [
+    {
+     "kind": "text",
+     "id": "i205",
+     "blocks": [
+      {
+       "t": "h",
+       "level": 2,
+       "c": [
+        {
+         "t": "text",
+         "v": "仓库概览"
+        }
+       ]
+      },
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "这个仓库只有一个 "
+        },
+        {
+         "t": "strong",
+         "v": "README.md"
+        },
+        {
+         "t": "text",
+         "v": " 文件和一次提交，工作区是干净的。"
+        }
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        [
+         {
+          "t": "p",
+          "c": [
+           {
+            "t": "text",
+            "v": "默认分支："
+           },
+           {
+            "t": "code",
+            "v": "main"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "t": "p",
+          "c": [
+           {
+            "t": "text",
+            "v": "提交数：1"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "t": "p",
+          "c": [
+           {
+            "t": "text",
+            "v": "未跟踪文件：无"
+           }
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "下一步建议先创建一个功能分支，再开始修改。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "footer": {
+    "text": "Worked for 0s · done 2:47 PM",
+    "duration": "0s"
+   },
+   "live": false
+  },
+  {
+   "id": "t220",
+   "user": {
+    "text": "Pasted line 1: some context the person pasted into the prompt.\nPasted line 2: some context the person pasted into the prompt.\nPasted line 3: some context the person pasted into the prompt.\nPasted line 4: some context the person pasted into the prompt.\nPasted line 5: some context the person pasted into the prompt.\nPasted line 6: some context the person pasted into the prompt.\nPasted line 7: some context the person pasted into the prompt.\nPasted line 8: some context the person pasted into the prompt.\nPasted line 9: some context the person pasted into the prompt.\nPasted line 10: some context the person pasted into the prompt.\nPasted line 11: some context the person pasted into the prompt.\nPasted line 12: some context the person pasted into the prompt.\nPasted line 13: some context the person pasted into the prompt.\nPasted line 14: some context the person pasted into the prompt.\nPasted line 15: some context the person pasted into the prompt.\nPasted line 16: some context the person pasted into the prompt.\nPasted line 17: some context the person pasted into the prompt.\nPasted line 18: some context the person pasted into the prompt.\nPasted line 19: some context the person pasted into the prompt.\nPasted line 20: some context the person pasted into the prompt.\nPasted line 21: some context the person pasted into the prompt.\nPasted line 22: some context the person pasted into the prompt.\nPasted line 23: some context the person pasted into the prompt.\nPasted line 24: some context the person pasted into the prompt.\nPasted line 25: some context the person pasted into the prompt.\n[[bench:short]]"
+   },
+   "items": [
+    {
+     "kind": "text",
+     "id": "i246",
+     "blocks": [
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "done"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "footer": {
+    "text": "Baked for 0s · done 2:47 PM",
+    "duration": "0s"
+   },
+   "live": false
+  }
+ ],
+ "live": null
+}

@@ -1,0 +1,8 @@
+7 "\x1bP>|vtcore\x1b\\"
+7 "\x1b[?0u"
+7 "\x1b]7501;?:states=idle,working,done,blocked,error:kinds=permission,question,auth\a"
+7 "\x1b[?62;22c"
+8 "\x1b[?2026;2$y"
+9 "\x1b[6;0;0t"
+9 "\x1b[?1016;2$y"
+9 "\x1b[?62;22c"

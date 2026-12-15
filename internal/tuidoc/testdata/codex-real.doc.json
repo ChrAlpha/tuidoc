@@ -1,0 +1,572 @@
+{
+ "agent": "codex",
+ "header": {
+  "product": "OpenAI Codex",
+  "version": "0.175.0",
+  "model": "GPT-6.2 Sol low",
+  "cwd": "/home/demo/projects/tuidoc-playground/real-model-session/codex-playground",
+  "notes": [
+   "permissions: YOLO mode",
+   "Tip: NEW: Network proxy can now be enabled from /experimental. Restart Codex after enabling it."
+  ]
+ },
+ "turns": [
+  {
+   "id": "t53",
+   "user": {
+    "text": "Read README.md and summarise it in two bullet points."
+   },
+   "items": [
+    {
+     "kind": "tool",
+     "id": "i67",
+     "tool": "Explore",
+     "verb": "Explored",
+     "status": "ok",
+     "steps": [
+      {
+       "verb": "Read",
+       "target": "README.md",
+       "status": "ok"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "id": "i75",
+     "blocks": [
+      {
+       "t": "ul",
+       "items": [
+        [
+         {
+          "t": "p",
+          "c": [
+           {
+            "t": "text",
+            "v": "The README describes a small scratch project."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "t": "p",
+          "c": [
+           {
+            "t": "text",
+            "v": "Its purpose is to record Codex screens."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "footer": {
+    "text": "Worked for 5s • 14:48",
+    "duration": "5s"
+   },
+   "live": false
+  },
+  {
+   "id": "t79",
+   "user": {
+    "text": "Create hello.go with a main function that prints hello, then run it with go run."
+   },
+   "items": [
+    {
+     "kind": "text",
+     "id": "i87",
+     "blocks": [
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "I’ll add "
+        },
+        {
+         "t": "code",
+         "v": "hello.go"
+        },
+        {
+         "t": "text",
+         "v": " in the project root and run it with "
+        },
+        {
+         "t": "code",
+         "v": "go run"
+        },
+        {
+         "t": "text",
+         "v": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "tool",
+     "id": "i94",
+     "tool": "Write",
+     "verb": "Added",
+     "target": "hello.go",
+     "status": "ok",
+     "diff": [
+      {
+       "n": 1,
+       "op": "+",
+       "text": "package main"
+      },
+      {
+       "n": 2,
+       "op": "+",
+       "text": ""
+      },
+      {
+       "n": 3,
+       "op": "+",
+       "text": "import \"fmt\""
+      },
+      {
+       "n": 4,
+       "op": "+",
+       "text": ""
+      },
+      {
+       "n": 5,
+       "op": "+",
+       "text": "func main() {"
+      },
+      {
+       "n": 6,
+       "op": "+",
+       "text": "    fmt.Println(\"hello\")"
+      },
+      {
+       "n": 7,
+       "op": "+",
+       "text": "}"
+      }
+     ]
+    },
+    {
+     "kind": "tool",
+     "id": "i103",
+     "tool": "Bash",
+     "verb": "Ran",
+     "target": "go run hello.go",
+     "status": "ok",
+     "output": [
+      [
+       {
+        "t": "hello",
+        "a": 2
+       }
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "id": "i117",
+     "blocks": [
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "Created "
+        },
+        {
+         "t": "code",
+         "v": "hello.go"
+        },
+        {
+         "t": "text",
+         "v": ". "
+        },
+        {
+         "t": "code",
+         "v": "go run hello.go"
+        },
+        {
+         "t": "text",
+         "v": " printed "
+        },
+        {
+         "t": "code",
+         "v": "hello"
+        },
+        {
+         "t": "text",
+         "v": " and exited successfully."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "footer": {
+    "text": "Worked for 7s • 14:48",
+    "duration": "7s"
+   },
+   "live": false
+  },
+  {
+   "id": "t122",
+   "user": {
+    "text": "Change the README title to 'Playground demo' and show me what changed."
+   },
+   "items": [
+    {
+     "kind": "text",
+     "id": "i132",
+     "blocks": [
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "I’ll update the README heading and inspect the diff so I can show the exact change."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "tool",
+     "id": "i135",
+     "tool": "Bash",
+     "verb": "Ran",
+     "target": "pwd \u0026\u0026 sed -n '1,40p' README.md \u0026\u0026 git diff -- README.md",
+     "status": "ok",
+     "output": [
+      [
+       {
+        "t": "/home/demo/projects/tuidoc-playground/real-model-session/codex-playground",
+        "a": 2
+       }
+      ],
+      [
+       {
+        "t": "# Scratch project",
+        "a": 2
+       }
+      ]
+     ],
+     "more": {
+      "lines": 1,
+      "hint": "^t to view transcript"
+     }
+    },
+    {
+     "kind": "tool",
+     "id": "i149",
+     "tool": "Edit",
+     "verb": "Edited",
+     "target": "README.md",
+     "status": "ok",
+     "diff": [
+      {
+       "n": 1,
+       "op": "-",
+       "text": "# Scratch project"
+      },
+      {
+       "n": 1,
+       "op": "+",
+       "text": "# Playground demo"
+      },
+      {
+       "n": 2,
+       "op": " ",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "kind": "tool",
+     "id": "i154",
+     "tool": "Bash",
+     "verb": "Ran",
+     "target": "git diff -- README.md",
+     "status": "ok",
+     "output": [
+      [
+       {
+        "t": "(no output)",
+        "a": 2
+       }
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "id": "i166",
+     "blocks": [
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "Updated the README title to "
+        },
+        {
+         "t": "strong",
+         "v": "Playground demo"
+        },
+        {
+         "t": "text",
+         "v": ". "
+        },
+        {
+         "t": "code",
+         "v": "git diff -- README.md"
+        },
+        {
+         "t": "text",
+         "v": " was empty afterward, so the change isn’t appearing in the diff."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "footer": {
+    "text": "Worked for 8s • 14:48",
+    "duration": "8s"
+   },
+   "live": false
+  },
+  {
+   "id": "t172",
+   "user": {
+    "text": "Make a short plan with three steps to add a test for hello.go, then do only the first step."
+   },
+   "items": [
+    {
+     "kind": "text",
+     "id": "i182",
+     "blocks": [
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "I’ll check the Go module and repository guidance, then carry out just the first planning step."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "tool",
+     "id": "i193",
+     "tool": "Bash",
+     "verb": "Ran",
+     "target": "rg --files -g 'AGENTS.md' -g 'go.mod' -g '*hello*' -g 'README.md' | sort \u0026\u0026 git status --short \u0026\u0026 git diff -- README.md",
+     "status": "ok",
+     "output": [
+      [
+       {
+        "t": "README.md",
+        "a": 2
+       }
+      ],
+      [
+       {
+        "t": "hello.go",
+        "a": 2
+       }
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "id": "i202",
+     "blocks": [
+      {
+       "t": "ol",
+       "start": 1,
+       "items": [
+        [
+         {
+          "t": "p",
+          "c": [
+           {
+            "t": "strong",
+            "v": "Inspect the project setup and"
+           },
+           {
+            "t": "text",
+            "v": " "
+           },
+           {
+            "t": "code",
+            "v": "hello.go"
+           },
+           {
+            "t": "text",
+            "v": " to identify how a test should run."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "t": "p",
+          "c": [
+           {
+            "t": "text",
+            "v": "Add a Go test that checks the program’s output."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "t": "p",
+          "c": [
+           {
+            "t": "text",
+            "v": "Run the test and verify it passes."
+           }
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "c": [
+        {
+         "t": "text",
+         "v": "I completed step 1. The project has "
+        },
+        {
+         "t": "code",
+         "v": "hello.go"
+        },
+        {
+         "t": "text",
+         "v": " but no "
+        },
+        {
+         "t": "code",
+         "v": "go.mod"
+        },
+        {
+         "t": "text",
+         "v": " or existing test setup, so a test will need to account for that."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "footer": {
+    "text": "Worked for 6s • 14:49",
+    "duration": "6s"
+   },
+   "live": false
+  },
+  {
+   "id": "t224",
+   "user": {
+    "text": "Explain in a short Markdown table what each file in this directory does."
+   },
+   "items": [
+    {
+     "kind": "tool",
+     "id": "i237",
+     "tool": "Bash",
+     "verb": "Ran",
+     "target": "rg --files -g '!**/.git/**' | sort \u0026\u0026 git status --short",
+     "status": "ok"
+    },
+    {
+     "kind": "text",
+     "id": "i250",
+     "blocks": [
+      {
+       "t": "table",
+       "head": [
+        [
+         {
+          "t": "text",
+          "v": "File"
+         }
+        ],
+        [
+         {
+          "t": "text",
+          "v": "Purpose"
+         }
+        ]
+       ],
+       "rows": [
+        [
+         [
+          {
+           "t": "code",
+           "v": "README.md"
+          }
+         ],
+         [
+          {
+           "t": "text",
+           "v": "Describes the scratch project for recording Codex screens."
+          }
+         ]
+        ],
+        [
+         [
+          {
+           "t": "code",
+           "v": "hello.go"
+          }
+         ],
+         [
+          {
+           "t": "text",
+           "v": "Defines a Go "
+          },
+          {
+           "t": "code",
+           "v": "main"
+          },
+          {
+           "t": "text",
+           "v": " function that prints "
+          },
+          {
+           "t": "code",
+           "v": "hello"
+          },
+          {
+           "t": "text",
+           "v": "."
+          }
+         ]
+        ]
+       ],
+       "align": [
+        "l",
+        "l"
+       ]
+      }
+     ]
+    }
+   ],
+   "footer": {
+    "text": "Worked for 7s • 14:49",
+    "duration": "7s"
+   },
+   "live": false
+  }
+ ],
+ "live": null
+}

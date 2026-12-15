@@ -1,0 +1,100 @@
+{"epoch":{"n":1,"origin":"start","text":"codex · gpt-6.2-sol · low","at":"2026-12-12T06:48:23.426857793Z","turn":false}}
+{"row":{"id":1,"e":1}}
+{"epoch":{"n":2,"origin":"gui","command_id":"codex-real-0-1797058105246","text":"Read README.md and summarise it in two bullet points.","at":"2026-12-12T06:48:25.304742833Z","turn":false}}
+{"epoch":{"n":2,"origin":"gui","command_id":"codex-real-0-1797058105246","text":"Read README.md and summarise it in two bullet points.","at":"2026-12-12T06:48:25.304742833Z","turn":true}}
+{"epoch":{"n":3,"origin":"gui","command_id":"codex-real-1-1797058112717","text":"Create hello.go with a main function that prints hello, then run it with go run.","at":"2026-12-12T06:48:32.777715104Z","turn":false}}
+{"epoch":{"n":3,"origin":"gui","command_id":"codex-real-1-1797058112717","text":"Create hello.go with a main function that prints hello, then run it with go run.","at":"2026-12-12T06:48:32.777715104Z","turn":true}}
+{"row":{"id":2,"e":1}}
+{"row":{"id":41,"e":1,"s":[{"t":"  "},{"t":"\u003e_ ","fg":"p75"},{"t":"OpenAI Codex","a":1},{"t":" (v0.175.0)","a":2}]}}
+{"row":{"id":42,"e":1,"s":[{"t":"     "},{"t":"/home/demo/projects/tuidoc-playground/real-model-session/codex-playground","a":2}]}}
+{"row":{"id":47,"e":1,"s":[{"t":"  permissions: ","a":2},{"t":"YOLO mode","fg":"p5","a":1}]}}
+{"row":{"id":3,"e":1}}
+{"row":{"id":50,"e":1,"s":[{"t":"  "},{"t":"Tip:","fg":"p211","a":1},{"t":" NEW: Network proxy can now be enabled from /experimental. Restart Codex after enabling it."}]}}
+{"epoch":{"n":4,"origin":"gui","command_id":"codex-real-2-1797058123042","text":"Change the README title to 'Playground demo' and show me what changed.","at":"2026-12-12T06:48:43.103445652Z","turn":false}}
+{"epoch":{"n":4,"origin":"gui","command_id":"codex-real-2-1797058123042","text":"Change the README title to 'Playground demo' and show me what changed.","at":"2026-12-12T06:48:43.103445652Z","turn":true}}
+{"row":{"id":4,"e":1}}
+{"row":{"id":52,"e":2,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"row":{"id":53,"e":2,"s":[{"t":"› ","fg":"p255","bg":"p238","a":3},{"t":"Read README.md and summarise it in two bullet points.","fg":"p255","bg":"p238"},{"t":"                                                                 ","bg":"p238"}]}}
+{"row":{"id":54,"e":2,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"row":{"id":5,"e":1}}
+{"row":{"id":67,"e":2,"s":[{"t":"•","a":2},{"t":" "},{"t":"Explored","a":1}]}}
+{"row":{"id":68,"e":2,"s":[{"t":"  └ ","a":2},{"t":"Read","fg":"p75"},{"t":" README.md"}]}}
+{"row":{"id":6,"e":1}}
+{"row":{"id":75,"e":2,"s":[{"t":"• ","a":2},{"t":"• ","fg":"p116"},{"t":"The README describes a small scratch project."}]}}
+{"row":{"id":76,"e":2,"s":[{"t":"  "},{"t":"• ","fg":"p116"},{"t":"Its purpose is to record Codex screens."}]}}
+{"row":{"id":7,"e":1}}
+{"row":{"id":77,"e":2,"s":[{"t":"  Worked for 5s • 14:48","a":2}]}}
+{"row":{"id":8,"e":1}}
+{"row":{"id":78,"e":3,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"row":{"id":79,"e":3,"s":[{"t":"› ","fg":"p255","bg":"p238","a":3},{"t":"Create hello.go with a main function that prints hello, then run it with go run.","fg":"p255","bg":"p238"},{"t":"                                      ","bg":"p238"}]}}
+{"row":{"id":80,"e":3,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"row":{"id":9,"e":1}}
+{"row":{"id":87,"e":3,"s":[{"t":"• ","a":2},{"t":"I’ll add "},{"t":"hello.go","fg":"#a6e3a1"},{"t":" in the project root and run it with "},{"t":"go run","fg":"#a6e3a1"},{"t":"."}]}}
+{"row":{"id":10,"e":1}}
+{"row":{"id":94,"e":3,"s":[{"t":"• ","a":2},{"t":"Added","a":1},{"t":" hello.go ("},{"t":"+7","fg":"p2"},{"t":" "},{"t":"-0","fg":"p1"},{"t":")"}]}}
+{"row":{"id":95,"e":3,"s":[{"t":"    ","bg":"p22"},{"t":"1 ","bg":"p22","a":2},{"t":"+","fg":"p2","bg":"p22"},{"t":"package","fg":"p219","bg":"p22"},{"t":" main","fg":"p189","bg":"p22"},{"t":"                                                                                                     ","bg":"p22"}]}}
+{"row":{"id":96,"e":3,"s":[{"t":"    ","bg":"p22"},{"t":"2 ","bg":"p22","a":2},{"t":"+","fg":"p2","bg":"p22"},{"t":"                                                                                                                 ","bg":"p22"}]}}
+{"row":{"id":97,"e":3,"s":[{"t":"    ","bg":"p22"},{"t":"3 ","bg":"p22","a":2},{"t":"+","fg":"p2","bg":"p22"},{"t":"import","fg":"p219","bg":"p22"},{"t":" ","fg":"p189","bg":"p22"},{"t":"\"fmt\"","fg":"p150","bg":"p22"},{"t":"                                                                                                     ","bg":"p22"}]}}
+{"row":{"id":98,"e":3,"s":[{"t":"    ","bg":"p22"},{"t":"4 ","bg":"p22","a":2},{"t":"+","fg":"p2","bg":"p22"},{"t":"                                                                                                                 ","bg":"p22"}]}}
+{"row":{"id":99,"e":3,"s":[{"t":"    ","bg":"p22"},{"t":"5 ","bg":"p22","a":2},{"t":"+","fg":"p2","bg":"p22"},{"t":"func","fg":"p219","bg":"p22"},{"t":" ","fg":"p189","bg":"p22"},{"t":"main","fg":"p153","bg":"p22"},{"t":"()","fg":"p251","bg":"p22"},{"t":" ","fg":"p189","bg":"p22"},{"t":"{","fg":"p251","bg":"p22"},{"t":"                                                                                                    ","bg":"p22"}]}}
+{"epoch":{"n":5,"origin":"gui","command_id":"codex-real-3-1797058134304","text":"Make a short plan with three steps to add a test for hello.go, then do only the first step.","at":"2026-12-12T06:48:54.364585412Z","turn":false}}
+{"epoch":{"n":5,"origin":"gui","command_id":"codex-real-3-1797058134304","text":"Make a short plan with three steps to add a test for hello.go, then do only the first step.","at":"2026-12-12T06:48:54.364585412Z","turn":true}}
+{"row":{"id":100,"e":3,"s":[{"t":"    ","bg":"p22"},{"t":"6 ","bg":"p22","a":2},{"t":"+","fg":"p2","bg":"p22"},{"t":"    fmt","fg":"p189","bg":"p22"},{"t":".","fg":"p116","bg":"p22"},{"t":"Println","fg":"p153","bg":"p22"},{"t":"(","fg":"p251","bg":"p22"},{"t":"\"hello\"","fg":"p150","bg":"p22"},{"t":")","fg":"p251","bg":"p22"},{"t":"                                                                                         ","bg":"p22"}]}}
+{"row":{"id":101,"e":3,"s":[{"t":"    ","bg":"p22"},{"t":"7 ","bg":"p22","a":2},{"t":"+","fg":"p2","bg":"p22"},{"t":"}","fg":"p251","bg":"p22"},{"t":"                                                                                                                ","bg":"p22"}]}}
+{"row":{"id":11,"e":1}}
+{"row":{"id":103,"e":3,"s":[{"t":"•","fg":"p2","a":1},{"t":" "},{"t":"Ran","a":1},{"t":" "},{"t":"go","fg":"#89b4fa"},{"t":" run hello.go","fg":"#cdd6f4"}]}}
+{"row":{"id":104,"e":3,"s":[{"t":"  └ hello","a":2}]}}
+{"row":{"id":12,"e":1}}
+{"row":{"id":117,"e":3,"s":[{"t":"• ","a":2},{"t":"Created "},{"t":"hello.go","fg":"#a6e3a1"},{"t":". "},{"t":"go run hello.go","fg":"#a6e3a1"},{"t":" printed "},{"t":"hello","fg":"#a6e3a1"},{"t":" and exited successfully."}]}}
+{"row":{"id":105,"e":3}}
+{"row":{"id":119,"e":3,"s":[{"t":"  Worked for 7s • 14:48","a":2}]}}
+{"row":{"id":120,"e":3}}
+{"row":{"id":121,"e":4,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"row":{"id":122,"e":4,"s":[{"t":"› ","fg":"p255","bg":"p238","a":3},{"t":"Change the README title to 'Playground demo' and show me what changed.","fg":"p255","bg":"p238"},{"t":"                                                ","bg":"p238"}]}}
+{"row":{"id":123,"e":4,"s":[{"t":"                                                                                                                        ","bg":"p238"}]}}
+{"row":{"id":124,"e":4}}
+{"row":{"id":132,"e":4,"s":[{"t":"• ","a":2},{"t":"I’ll update the README heading and inspect the diff so I can show the exact change."}]}}
+{"row":{"id":126,"e":4}}
+{"row":{"id":135,"e":4,"s":[{"t":"•","fg":"p2","a":1},{"t":" "},{"t":"Ran","a":1},{"t":" "},{"t":"pwd","fg":"#89b4fa"},{"t":" ","fg":"#cdd6f4"},{"t":"\u0026\u0026","fg":"#94e2d5"},{"t":" ","fg":"#cdd6f4"},{"t":"sed","fg":"#89b4fa"},{"t":" -","fg":"#9399b2"},{"t":"n","fg":"#eba0ac"},{"t":" ","fg":"#cdd6f4"},{"t":"'1,40p'","fg":"#a6e3a1"},{"t":" README.md ","fg":"#cdd6f4"},{"t":"\u0026\u0026","fg":"#94e2d5"},{"t":" ","fg":"#cdd6f4"},{"t":"git","fg":"#89b4fa"},{"t":" diff","fg":"#cdd6f4"},{"t":" --","fg":"#94e2d5"},{"t":" README.md","fg":"#cdd6f4"}]}}
+{"row":{"id":136,"e":4,"s":[{"t":"  └ /home/demo/projects/tuidoc-playground/real-model-session/codex-playground","a":2}]}}
+{"row":{"id":137,"e":4,"s":[{"t":"    "},{"t":"# Scratch project","a":2}]}}
+{"row":{"id":133,"e":4}}
+{"epoch":{"n":6,"origin":"gui","command_id":"codex-real-4-1797058143630","text":"Explain in a short Markdown table what each file in this directory does.","at":"2026-12-12T06:49:03.697945114Z","turn":false}}
+{"epoch":{"n":6,"origin":"gui","command_id":"codex-real-4-1797058143630","text":"Explain in a short Markdown table what each file in this directory does.","at":"2026-12-12T06:49:03.697945114Z","turn":true}}
+{"row":{"id":138,"e":4,"s":[{"t":"    "},{"t":"+1 line (^t to view transcript)","a":2}]}}
+{"row":{"id":139,"e":4}}
+{"row":{"id":149,"e":4,"s":[{"t":"• ","a":2},{"t":"Edited","a":1},{"t":" README.md ("},{"t":"+1","fg":"p2"},{"t":" "},{"t":"-1","fg":"p1"},{"t":")"}]}}
+{"row":{"id":150,"e":4,"s":[{"t":"    ","bg":"p52"},{"t":"1 ","bg":"p52","a":2},{"t":"-","fg":"p1","bg":"p52"},{"t":"#","fg":"p146","bg":"p52"},{"t":" ","fg":"p211","bg":"p52"},{"t":"Scratch project","fg":"p116","bg":"p52"},{"t":"                                                                                                ","bg":"p52"}]}}
+{"row":{"id":151,"e":4,"s":[{"t":"    ","bg":"p22"},{"t":"1 ","bg":"p22","a":2},{"t":"+","fg":"p2","bg":"p22"},{"t":"#","fg":"p251","bg":"p22"},{"t":" ","fg":"p218","bg":"p22"},{"t":"Playground demo","fg":"p116","bg":"p22"},{"t":"                                                                                                ","bg":"p22"}]}}
+{"row":{"id":152,"e":4,"s":[{"t":"    "},{"t":"2","a":2}]}}
+{"row":{"id":140,"e":4}}
+{"row":{"id":154,"e":4,"s":[{"t":"•","fg":"p2","a":1},{"t":" "},{"t":"Ran","a":1},{"t":" "},{"t":"git","fg":"#89b4fa"},{"t":" diff","fg":"#cdd6f4"},{"t":" --","fg":"#94e2d5"},{"t":" README.md","fg":"#cdd6f4"}]}}
+{"row":{"id":155,"e":4,"s":[{"t":"  └ (no output)","a":2}]}}
+{"row":{"id":153,"e":4}}
+{"row":{"id":166,"e":4,"s":[{"t":"• ","a":2},{"t":"Updated the README title to "},{"t":"Playground demo","fg":"p211","a":1},{"t":". "},{"t":"git diff -- README.md","fg":"#a6e3a1"},{"t":" was empty afterward, so the change isn’t appearing"}]}}
+{"row":{"id":167,"e":4,"s":[{"t":"  in the diff."}]}}
+{"row":{"id":253,"e":6,"s":[{"t":"  Worked for 8s • 14:48","a":2}]}}
+{"row":{"id":172,"e":5,"s":[{"t":"› ","fg":"p255","bg":"p238","a":3},{"t":"Make a short plan with three steps to add a test for hello.go, then do only the first step.","fg":"p255","bg":"p238"},{"t":"                           ","bg":"p238"}]}}
+{"row":{"id":182,"e":5,"s":[{"t":"• ","a":2},{"t":"I’ll check the Go module and repository guidance, then carry out just the first planning step."}]}}
+{"row":{"id":193,"e":5,"s":[{"t":"•","fg":"p2","a":1},{"t":" "},{"t":"Ran","a":1},{"t":" "},{"t":"rg","fg":"#89b4fa"},{"t":" --","fg":"#9399b2"},{"t":"files","fg":"#eba0ac"},{"t":" -","fg":"#9399b2"},{"t":"g","fg":"#eba0ac"},{"t":" ","fg":"#cdd6f4"},{"t":"'AGENTS.md'","fg":"#a6e3a1"},{"t":" -","fg":"#9399b2"},{"t":"g","fg":"#eba0ac"},{"t":" ","fg":"#cdd6f4"},{"t":"'go.mod'","fg":"#a6e3a1"},{"t":" -","fg":"#9399b2"},{"t":"g","fg":"#eba0ac"},{"t":" ","fg":"#cdd6f4"},{"t":"'*hello*'","fg":"#a6e3a1"},{"t":" -","fg":"#9399b2"},{"t":"g","fg":"#eba0ac"},{"t":" ","fg":"#cdd6f4"},{"t":"'README.md'","fg":"#a6e3a1"},{"t":" ","fg":"#cdd6f4"},{"t":"|","fg":"#94e2d5"},{"t":" ","fg":"#cdd6f4"},{"t":"sort","fg":"#89b4fa"},{"t":" ","fg":"#cdd6f4"},{"t":"\u0026\u0026","fg":"#94e2d5"},{"t":" ","fg":"#cdd6f4"},{"t":"git","fg":"#89b4fa"},{"t":" status","fg":"#cdd6f4"},{"t":" --","fg":"#9399b2"},{"t":"short","fg":"#eba0ac"},{"t":" ","fg":"#cdd6f4"},{"t":"\u0026\u0026","fg":"#94e2d5"},{"t":" ","fg":"#cdd6f4"},{"t":"git","fg":"#89b4fa"},{"t":" diff","fg":"#cdd6f4"},{"t":" --","fg":"#94e2d5"}]}}
+{"row":{"id":190,"e":5,"s":[{"t":"  │ ","a":2},{"t":"README.md","fg":"#cdd6f4"}]}}
+{"row":{"id":238,"e":6,"s":[{"t":"  └ README.md","a":2}]}}
+{"row":{"id":239,"e":6,"s":[{"t":"    "},{"t":"hello.go","a":2}]}}
+{"row":{"id":202,"e":5,"s":[{"t":"• ","a":2},{"t":"1. ","fg":"p12"},{"t":"Inspect the project setup and ","fg":"p211","a":1},{"t":"hello.go","fg":"#a6e3a1"},{"t":" to identify how a test should run."}]}}
+{"row":{"id":206,"e":5,"s":[{"t":"  "},{"t":"2. ","fg":"p12"},{"t":"Add a Go test that checks the program’s output."}]}}
+{"row":{"id":209,"e":5,"s":[{"t":"  "},{"t":"3. ","fg":"p12"},{"t":"Run the test and verify it passes."}]}}
+{"row":{"id":218,"e":5,"s":[{"t":"  I completed step 1. The project has "},{"t":"hello.go","fg":"#a6e3a1"},{"t":" but no "},{"t":"go.mod","fg":"#a6e3a1"},{"t":" or existing test setup, so a test will need to account for"}]}}
+{"row":{"id":219,"e":5,"s":[{"t":"  that."}]}}
+{"row":{"id":221,"e":5,"s":[{"t":"  Worked for 6s • 14:49","a":2}]}}
+{"row":{"id":224,"e":6,"s":[{"t":"› ","fg":"p255","bg":"p238","a":3},{"t":"Explain in a short Markdown table what each file in this directory does.","fg":"p255","bg":"p238"},{"t":"                                              ","bg":"p238"}]}}
+{"row":{"id":237,"e":6,"s":[{"t":"•","fg":"p2","a":1},{"t":" "},{"t":"Ran","a":1},{"t":" "},{"t":"rg","fg":"#89b4fa"},{"t":" --","fg":"#9399b2"},{"t":"files","fg":"#eba0ac"},{"t":" -","fg":"#9399b2"},{"t":"g","fg":"#eba0ac"},{"t":" ","fg":"#cdd6f4"},{"t":"'!**/.git/**'","fg":"#a6e3a1"},{"t":" ","fg":"#cdd6f4"},{"t":"|","fg":"#94e2d5"},{"t":" ","fg":"#cdd6f4"},{"t":"sort","fg":"#89b4fa"},{"t":" ","fg":"#cdd6f4"},{"t":"\u0026\u0026","fg":"#94e2d5"},{"t":" ","fg":"#cdd6f4"},{"t":"git","fg":"#89b4fa"},{"t":" status","fg":"#cdd6f4"},{"t":" --","fg":"#9399b2"},{"t":"short","fg":"#eba0ac"}]}}
+{"row":{"id":250,"e":6,"s":[{"t":"• ","fg":"#f9e2af","a":3},{"t":" File         Purpose","fg":"#f9e2af","a":1}]}}
+{"row":{"id":251,"e":6,"s":[{"t":"  "},{"t":"━━━━━━━━━━━  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━","a":2}]}}
+{"row":{"id":252,"e":6,"s":[{"t":"   "},{"t":"README.md","fg":"#a6e3a1"},{"t":"    Describes the scratch project for recording Codex screens."}]}}
+{"row":{"id":261,"e":6,"s":[{"t":"  "},{"t":"───────────  ────────────────────────────────────────────────────────────","a":2}]}}
+{"row":{"id":262,"e":6,"s":[{"t":"   "},{"t":"hello.go","fg":"#a6e3a1"},{"t":"     Defines a Go "},{"t":"main","fg":"#a6e3a1"},{"t":" function that prints "},{"t":"hello","fg":"#a6e3a1"},{"t":"."}]}}
+{"row":{"id":265,"e":6,"s":[{"t":"  Worked for 7s • 14:49","a":2}]}}
+{"row":{"id":43,"e":1,"s":[{"t":"────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────","fg":"p244"}]}}
+{"row":{"id":44,"e":1,"s":[{"t":"›","a":1},{"t":" "},{"t":"Ask Codex to do anything","a":2}]}}
+{"row":{"id":69,"e":2,"s":[{"t":"  "},{"t":"GPT-6.2 Sol low","fg":"p223"},{"t":" · "},{"t":"/home/demo/projects/tuidoc-playground/real-model-session/codex-playground","fg":"p151"},{"t":" · "},{"t":"main","fg":"p111"},{"t":" · "},{"t":"Context 3% used","fg":"p216"},{"t":" …"}]}}
+{"row":{"id":264,"e":6,"s":[{"t":"  "},{"t":"←","a":1},{"t":" for agents · "},{"t":"?","a":1},{"t":" for shortcuts                                                              ⚠ "},{"t":"2 warnings","fg":"p179"},{"t":" · "},{"t":"f2","a":1},{"t":" to view"}]}}

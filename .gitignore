@@ -1,0 +1,11 @@
+bin/
+dist/
+*.out
+*.test
+.env
+.env.*
+.DS_Store
+node_modules/
+/tuidoc
+.worktrees/
+.playwright-mcp/
