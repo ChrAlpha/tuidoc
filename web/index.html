@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tuidoc</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xterm/xterm@6.0.0/css/xterm.css" integrity="sha384-n2n7twoohnW+d3myBKaUgl7DSiwidw6MkQy9oesGzkPpMjejKRR3XlnD+5yCdtBD" crossorigin="anonymous">
+<link rel="stylesheet" href="/app.css">
+<script src="https://cdn.jsdelivr.net/npm/@xterm/xterm@6.0.0/lib/xterm.js" integrity="sha384-f/1U6Z9wM4D71a5eRXEZnyOTMOvjqxr2XLwh+Go1OvIl3L3tOcvUrzudnhbECwl4" crossorigin="anonymous"></script>
+<script src="/app.js" defer></script>
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="sidebar" id="sidebar" aria-label="Sessions">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">T</div>
+      <div>
+        <div class="brand-name">tuidoc</div>
+        <div class="brand-sub">agent TUI as a chat</div>
+      </div>
+    </div>
+    <a class="side-new" href="#/new"><i data-icon="plus"></i>New session</a>
+    <div class="list-label">Sessions</div>
+    <nav class="sessions" id="sessions"></nav>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Show sessions"><i data-icon="menu"></i></button>
+      <div class="heading">
+        <h1 class="title" id="title">New session</h1>
+        <div class="chips" id="chips"></div>
+      </div>
+      <div class="seg" id="view-seg" role="group" aria-label="View" hidden>
+        <button type="button" data-view="gui" aria-pressed="true" title="GUI (Ctrl+J)">GUI</button>
+        <button type="button" data-view="tui" aria-pressed="false" title="TUI (Ctrl+J)">TUI</button>
+      </div>
+      <div class="menu" id="menu" hidden>
+        <button class="icon-btn" id="menu-btn" type="button" aria-label="Session actions" aria-haspopup="menu" aria-expanded="false"><i data-icon="more"></i></button>
+        <div class="menu-pop" id="menu-pop" role="menu" hidden>
+          <button type="button" role="menuitem" id="restart"><i data-icon="restart"></i>Restart</button>
+          <button type="button" role="menuitem" id="terminate" class="danger"><i data-icon="power"></i>Terminate</button>
+          <div class="menu-hint">A restart starts the CLI afresh; the history here stays.</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="banner" id="banner" hidden>
+      <span class="dot off"></span>
+      <div class="banner-text" id="banner-text"></div>
+      <button class="btn btn-outline btn-small" id="resume" type="button"><i data-icon="play"></i>Start again</button>
+    </div>
+
+    <section class="stage" id="stage">
+      <div class="empty" id="welcome" hidden>
+        <div class="empty-inner">
+          <h2>Start a session</h2>
+          <p>The agent runs as its real TUI on a terminal. The GUI reads that terminal's screen into a conversation, so both views always show the same session. Pick a CLI, then send the first message.</p>
+          <div class="agents" id="agent-cards"></div>
+        </div>
+      </div>
+
+      <div class="empty" id="missing" hidden>
+        <div class="empty-inner">
+          <h2>Session not found</h2>
+          <p>It may belong to another console. Pick a session on the left or start a new one.</p>
+        </div>
+      </div>
+
+      <div class="gui" id="gui" hidden>
+        <div class="doc" id="doc">
+          <div class="loading" id="gui-loading"><span class="spinner"></span>Loading the session</div>
+          <div id="doc-head"></div>
+          <div class="turns" id="turns"></div>
+          <div class="doc-empty" id="doc-empty" hidden>Nothing here yet. Send a message below, or type into the TUI: both land in this conversation.</div>
+          <div class="live-line" id="live-line" role="status" hidden></div>
+        </div>
+      </div>
+
+      <div class="tui" id="tui" hidden>
+        <div class="tui-hint"><i data-icon="terminal"></i><span>You're typing into the real <b id="tui-agent">agent</b> TUI. The GUI shows the same session.</span><span class="keys">Ctrl+J switches views</span></div>
+        <div class="term-box" id="term-box"><div class="term" id="term"></div></div>
+      </div>
+    </section>
+
+    <footer class="dock">
+      <div class="dock-inner">
+        <button class="jump" id="jump" type="button" aria-label="Jump to latest" hidden><i data-icon="down"></i></button>
+        <div class="needs" id="needs" role="alert" hidden>
+          <div class="needs-head">
+            <span class="dot blocked"></span>
+            <span class="needs-title" id="needs-title"></span>
+            <span class="needs-kind" id="needs-kind" hidden></span>
+          </div>
+          <div class="needs-msg" id="needs-msg"></div>
+          <div class="needs-rows rows" id="needs-rows" hidden></div>
+          <div class="needs-keys" data-keys></div>
+        </div>
+        <div class="tui-draft" id="tui-draft" hidden>
+          <i data-icon="keyboard"></i>
+          <span class="tui-draft-label">Typed in the TUI, not sent</span>
+          <span class="tui-draft-text" id="tui-draft-text"></span>
+        </div>
+        <div class="ready-hint" id="ready-hint" hidden>
+          <i data-icon="terminal"></i>
+          <span id="ready-hint-text"></span>
+        </div>
+        <div class="pending" id="pending" aria-live="polite"></div>
+        <form class="composer" id="composer" autocomplete="off">
+          <textarea id="input" rows="1" placeholder="Message the agent" aria-label="Message"></textarea>
+          <button class="send" id="send" type="submit" aria-label="Send" disabled><i data-icon="send"></i></button>
+        </form>
+        <div class="statusbar" id="statusbar">
+          <span class="status" id="status" hidden><span class="dot" id="status-dot"></span><span class="status-text" id="status-text"></span></span>
+          <label class="picker" id="preset-picker"><span class="picker-cap">CLI</span><select id="preset"></select></label>
+          <label class="picker text cwd" id="cwd-picker"><span class="picker-cap">cwd</span><input id="cwd" spellcheck="false" placeholder="/absolute/path"></label>
+          <span class="bar-hint">Enter to send · Shift+Enter for a new line</span>
+          <button class="btn btn-ghost btn-small" id="stop" type="button" hidden disabled><i data-icon="stop"></i>Stop</button>
+        </div>
+      </div>
+    </footer>
+  </main>
+</div>
+
+<dialog id="dialog">
+  <form method="dialog">
+    <div class="dialog-body"><h3 id="dialog-title"></h3><p id="dialog-text"></p></div>
+    <div class="dialog-actions">
+      <button class="btn btn-ghost" value="cancel" type="submit">Cancel</button>
+      <button class="btn btn-primary" value="ok" type="submit" id="dialog-ok"></button>
+    </div>
+  </form>
+</dialog>
+<div class="toasts" id="toasts" aria-live="assertive"></div>
+</body>
+</html>
