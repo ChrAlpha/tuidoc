@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@xterm/xterm@6.0.0/css/xterm.css" integrity="sha384-n2n7twoohnW+d3myBKaUgl7DSiwidw6MkQy9oesGzkPpMjejKRR3XlnD+5yCdtBD" crossorigin="anonymous">
 <link rel="stylesheet" href="/app.css">
 <script src="https://cdn.jsdelivr.net/npm/@xterm/xterm@6.0.0/lib/xterm.js" integrity="sha384-f/1U6Z9wM4D71a5eRXEZnyOTMOvjqxr2XLwh+Go1OvIl3L3tOcvUrzudnhbECwl4" crossorigin="anonymous"></script>
-<script src="/app.js" defer></script>
+<script type="module" src="/js/main.js"></script>
 </head>
 <body>
 <div class="app" id="app">
@@ -85,7 +85,7 @@
       </div>
     </section>
 
-    <footer class="dock">
+    <footer class="dock" id="dock">
       <div class="dock-inner">
         <button class="jump" id="jump" type="button" aria-label="Jump to latest" hidden><i data-icon="down"></i></button>
         <div class="needs" id="needs" role="alert" hidden>

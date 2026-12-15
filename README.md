@@ -86,7 +86,7 @@ Input goes the other way through one writer: `internal/arbiter` holds one GUI me
 | `internal/arbiter` | when the one held message may be typed, and when the stop key may be |
 | `internal/session` | one CLI per session behind Start, Send, Stop and Terminate, with a terminal view and a row log |
 | `cmd/tuidoc` | `serve`, `probe`, `parse` and `presets` |
-| `web` | the console's page, embedded in the binary |
+| `web` | the console's page: native ES modules typed with JSDoc, no build step, embedded in the binary |
 | `docs/findings.md` | the measured CLI behaviour the design rests on |
 
 ## Limits

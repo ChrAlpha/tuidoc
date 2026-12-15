@@ -237,7 +237,7 @@ func (c *console) routes() http.Handler {
 	mux := http.NewServeMux()
 	page := http.FileServerFS(web.Assets)
 	mux.Handle("GET /{$}", page)
-	mux.Handle("GET /app.js", page)
+	mux.Handle("GET /js/{file}", page)
 	mux.Handle("GET /app.css", page)
 	mux.HandleFunc("GET /api/config", c.config)
 	mux.HandleFunc("GET /api/sessions", c.list)

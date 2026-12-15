@@ -3,7 +3,8 @@ package web
 
 import "embed"
 
-// Assets is the page: index.html, app.js and app.css at its root.
+// Assets is the page: index.html, app.css and the ES modules under js, at
+// its root.
 //
-//go:embed index.html app.js app.css
+//go:embed index.html app.css js
 var Assets embed.FS

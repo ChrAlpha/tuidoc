@@ -33,6 +33,7 @@ tuidoc runs a coding agent CLI on a Linux PTY and reads its screen back as a con
 
 - Conventional Commits (`type(scope): summary`). No AI co-author or `Generated-by` trailers.
 - Go from `mise.toml`. Code is gofmt-formatted and `go vet`-clean; code and comments are plain English.
+- The page (`web`) is native ES modules typed with JSDoc: no build step and no dependency besides xterm.js. `npx -p typescript tsc -p web/jsconfig.json` checks it.
 - Errors are wrapped with `%w`. Required dependencies are wired in constructors, without nil guards.
 - Tests are deterministic and pass under `-race`. Timing logic is tested with `testing/synctest`, not sleeps.
 - A new measurement goes into `docs/findings.md` with the CLI versions and how it was observed. When behaviour, commands or layout change, update `README.md`, `AGENTS.md` and `docs/findings.md` in the same change.

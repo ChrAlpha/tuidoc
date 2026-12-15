@@ -427,7 +427,7 @@ button:disabled { cursor: default; }
   min-height: 0;
   overflow: auto;
   overscroll-behavior: contain;
-  overflow-anchor: none; /* app.js keeps the reader at the bottom or in place */
+  overflow-anchor: none; /* gui.js keeps the reader at the bottom or in place */
 }
 .doc {
   max-width: var(--column);

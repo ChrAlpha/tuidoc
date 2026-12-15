@@ -1061,13 +1061,15 @@ func TestLogIsBounded(t *testing.T) {
 	}
 }
 
-// The page is index.html, app.js and app.css; index.html loads xterm.js from
-// a pinned URL with its integrity hash.
+// The page is index.html, app.css and the ES modules under js; index.html
+// loads xterm.js from a pinned URL with its integrity hash.
 func TestPage(t *testing.T) {
 	hs := newHarness(t)
 	for _, f := range []struct{ path, typ, holds string }{
 		{"/", "text/html; charset=utf-8", `src="https://cdn.jsdelivr.net/npm/@xterm/xterm@6.0.0/lib/xterm.js" integrity="sha384-`},
-		{"/app.js", "text/javascript; charset=utf-8", "/api/sessions"},
+		{"/", "text/html; charset=utf-8", `<script type="module" src="/js/main.js">`},
+		{"/js/main.js", "text/javascript; charset=utf-8", "boot();"},
+		{"/js/state.js", "text/javascript; charset=utf-8", "/api/sessions"},
 		{"/app.css", "text/css; charset=utf-8", "{"},
 	} {
 		resp, err := http.Get(hs.srv.URL + f.path)
@@ -1082,4 +1084,5 @@ func TestPage(t *testing.T) {
 	}
 	hs.must(http.StatusNotFound, "GET", "/other", nil)
 	hs.must(http.StatusNotFound, "GET", "/web.go", nil)
+	hs.must(http.StatusNotFound, "GET", "/js/", nil)
 }
